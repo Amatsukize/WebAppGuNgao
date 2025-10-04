@@ -1,0 +1,115 @@
+@{
+    ViewData["Title"] = "Home Page";
+}
+@model GuNgao.Models.ThreadPost
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/thread.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+<section class="player_thread">
+    <div class="player-request-join-section">
+       <p class="amount_player">Player 0/5</p>
+       <div class="player_contain">
+            <div class="parallelogram">
+                <a href=""class=player_profile>
+                    <img src="https://i2.wp.com/genshinbuilds.aipurrjects.com/genshin/characters/hu_tao/image.png?strip=all&quality=75&w=256" alt="">
+                    <p class="player_name">Taraxa</p>
+                </a>
+            </div>
+            <div class="parallelogram">
+                <a href=""class=player_profile>
+                    <img src="https://i.pinimg.com/736x/f0/95/f8/f095f894bb56039246042b54f1aebcc3.jpg" alt="">
+                    <p class="player_name">Warachot</p>
+                </a>
+            </div>
+            <div class="parallelogram">
+                <a href=""class=player_profile>
+                    <img src="https://i1.sndcdn.com/artworks-dz74b2QzsPqQ2RDu-qxNGLw-t500x500.jpg" alt="">
+                    <p class="player_name">Phet</p>
+                </a>
+            </div>
+            <div class="parallelogram">
+                <span id="add" class="material-symbols-outlined">add_circle</span>
+            </div>
+            <div class="parallelogram">
+                <span id="add" class="material-symbols-outlined">add_circle</span>
+            </div>
+            <div class="parallelogram">
+                <span id="add" class="material-symbols-outlined">add_circle</span>
+            </div>
+            <div class="parallelogram">
+                <span id="add" class="material-symbols-outlined">add_circle</span>
+            </div>
+            <div class="parallelogram">
+                <span id="add" class="material-symbols-outlined">add_circle</span>
+            </div>
+            <div class="parallelogram">
+                <span id="add" class="material-symbols-outlined">add_circle</span>
+            </div>
+            <div class="parallelogram">
+                <span id="add" class="material-symbols-outlined">add_circle</span>
+            </div>
+       </div>
+       <div class="request_contain">
+        <div class="req_from_player">
+                <p class="p_to_join">HutaoSimp request to join</p>
+                <div class="acp_rej">
+                    <a href=""><p class="acp_btn">Accept</p></a>
+                    <a href=""><p class="rej_btn">Reject</p></a>
+                </div>
+            </div>
+            <div class="req_from_player">
+                <p class="p_to_join">nsza request to join</p>
+                <div class="acp_rej">
+                    <a href=""><p class="acp_btn">Accept</p></a>
+                    <a href=""><p class="rej_btn">Reject</p></a>
+                </div>
+            </div>
+       </div>
+    </div>
+    <div class="comment_section">
+        <p class='comment_header'>All Comment 8 &#9661;</p>
+        <hr>
+        <div class="comment">
+        @if (Model.Comments.Count > 0)
+        {
+            @for (int i = 0; i < Model.Comments.Count; i++)
+            {
+                var comment = Model.Comments[i];
+                <div class="box_comment">
+                    <div class="user_img">
+                        <img src="https://i2.wp.com/genshinbuilds.aipurrjects.com/genshin/characters/hu_tao/image.png?strip=all&quality=75&w=256" alt="">
+                    </div>
+                    <div class="comment_details">
+                        <p class="username">@comment.User</p>
+                        <p class="title">คอมเมนต์ที่ @(i + 1)</p> <!-- นับเริ่มจาก 1 -->
+                        <p class="user_comment">@comment.Text</p>
+                        <p class="title">
+                            <span id="date">@comment.Date</span>
+                            <span class="material-symbols-outlined" id="thumbup">thumb_up </span>
+                            <span class="amount">@comment.Like</span>
+                            <span class="material-symbols-outlined" id="thumbdown">thumb_down </span>
+                            <span class="amount">@comment.Dislike</span>
+                        </p>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <div class="no_comment">
+                <p lang="th">ขณะนี้ยังไม่มี Comment ใดๆ..</p>
+            </div>
+        }
+
+        </div>
+        <form action="#" class="text_user_comment">
+            <input type="text" class="text_user_input" placeholder="แสดงความคิดเห็นต่อกิจกรรมของคุณอย่างสุภาพ~" >
+            <input type="submit" class="text_user_submit" value="Send">
+        </form>
+    </div>
+</section>

@@ -1,0 +1,69 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+@model List<GuNgao.Models.ThreadPost>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/index.css" asp-append-version="true" />
+</head>
+
+<div class="slider_image_section">
+        <div class="triangle">
+            
+        </div>
+        <div class="image_box">
+            <div><p class="font_page">Homepage</p></div>
+            <div class="slider">
+                <img src="https://fastcdn.hoyoverse.com/content-v2/nap/127944/91cc658da7296aecc4d7f0cf0f3b5b72_610646582846296521.png" alt="">
+                <img src="https://fastcdn.hoyoverse.com/content-v2/nap/127917/905f09b2946820cb36d45ab7cbc0b8c7_3513776320102909762.png" alt="">
+                <img src="https://fastcdn.hoyoverse.com/content-v2/nap/127859/46e77fb4ddcd83a6924151c8b7a58ca4_3954138680709498053.png" alt="">
+                <img src="https://fastcdn.hoyoverse.com/content-v2/nap/127859/46e77fb4ddcd83a6924151c8b7a58ca4_7772295095281172567.png" alt="">
+                <img src="https://fastcdn.hoyoverse.com/content-v2/nap/127859/46e77fb4ddcd83a6924151c8b7a58ca4_3954138680709498053.png" alt="">
+            </div>
+        </div>
+        
+    </div>
+    <div class="sort_by">
+        <button class="sort_btn">
+            <a href="">Lastet</a>
+        </button>
+        <button class="sort_btn">
+            <a href="">Oldest</a>
+        </button>
+        <button class="sort_btn">
+            <a href="">Popularity</a>
+        </button>
+        <button class="sort_btn">
+            <a href="">Comment  </a>
+        </button>
+    </div>
+    <div class="content-thread">
+        @if (Model != null)
+        {
+            @foreach (var post in Model)
+            {
+                <a href="@post.Url">
+                    <div class="thread">
+                        <img src="@post.ImageUrl" alt="">
+                    </div>
+                    <div class="content">
+                    <div class="date-tag">
+                            <div class="date">@post.Date</div>
+                            <div class="tag">@post.Tag</div>
+                    </div>
+                    <div class="description">
+                        @post.Description
+                    </div>
+                    <p class="requirement">Requirement: @post.Requirement</p>
+                    </div>
+                </a>
+            }
+        }
+        else
+        {
+            <p>No posts available.</p>
+        }
+    </div>  

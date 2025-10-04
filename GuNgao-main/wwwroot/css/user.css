@@ -1,0 +1,271 @@
+@import url('https://fonts.googleapis.com/css2?family=Mitr:wght@200;300;400;500;600;700&display=swap');
+/* ปุ่มที่มี lang="th" ใช้ฟอนต์ Itim */
+button:lang(th) {
+    font-family: "Mitr", cursive;
+    font-style: italic;
+    font-size: 12px;
+}
+.layout{
+    width: 100%;
+    height: 780px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.user_box_layout{
+    width: 80%;
+    height: 600px;
+    margin: 80px 20px 20px 20px;
+    background-color: #000000;
+    border-radius: 20px;
+    border :4px solid #272727;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding:3px;
+    box-sizing: border-box;
+    flex-direction: column;
+}
+.user_box{
+    width: 100%;
+    height: 100%;
+    border-radius: 14px;
+    box-sizing: border-box;
+}
+.user_profile{
+    width: 100%;
+    height: 60%;
+    border-radius: 14px;
+    background: linear-gradient(to bottom, #272727, #ffcc0000);
+}
+.setting_profile{
+    width: 100%;
+    height: 18%;
+    background-color: #252525;
+    border-radius: 14px 14px 0px 0px;
+    display: flex;
+    background-image: linear-gradient(rgba(37, 37, 37, 0.6), rgba(37, 37, 37, 0.6)), url('https://media.istockphoto.com/id/1411122313/vector/elegant-black-background-vector-illustration-with-vintage-distressed-grunge-texture-and-dark.jpg?s=612x612&w=0&k=20&c=tPe5ny-fKclwMceZi2tq3WIDUniLQ0MM20dVqwQ6Pq0=');
+}
+
+.uid_section{
+    height: 85%;
+    flex:7;
+    display: flex;
+    align-items: center;
+    margin-left: 15px;
+    
+}
+.uid{
+    background-color: #000000;
+    height: 30px;
+    width: 180px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    border-radius: 20px;
+    padding-bottom: 3px;
+    box-shadow: 1px 1px 1.5px rgba(176, 176, 176, 0.237); 
+}
+.copy_btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:#00000000;
+    color: white;
+    border: none;
+    padding-left: 5px;
+}
+#copy_icon{
+    font-size: 16px;
+}
+.setting{
+    height: 85%;
+    flex:3;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.btn_profile{
+    width: 140px;
+    height: 35px;
+    background-color: #000000;
+    color: white;
+    border :4px solid #2f2f2f;
+    outline: 2px solid rgb(0, 0, 0);
+    border-radius: 20px;
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.5); 
+}
+.profile_data{
+    width: 100%;
+    background-color: #252525;
+    height: 82%;
+    border-radius: 14px ;
+    outline: 4px solid rgb(0, 0, 0); 
+    position: relative;
+    bottom: 5px;
+    background: linear-gradient(to bottom, #272727, #ffcc0000);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 11px;
+    flex-direction: column;
+}
+.profile_pics_data{
+    z-index: 2;
+    width: 100%;
+    height: 80%;
+    border-radius: 10px ;
+    background-color:gray ;
+    background-image: url("https://www.psu.com/wp/wp-content/uploads/2020/10/Genshin-Impact-PS4-Wallpapers-14.jpg");
+    background-size:1300px;
+    background-position: center 63%;
+    background-repeat: no-repeat; 
+    transform: scaleX(-1);
+    display: flex;
+    outline: 2px solid black;
+    border: 3px solid rgba(128, 128, 128, 0.54);
+}
+.p_pics_d_section1{
+    width: 70%;
+    height: 100%;
+}
+
+.p_pics_d_section2{
+    width: 30%;
+    display: flex;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.img_user_name{
+    transform: scaleX(-1);
+    display: flex;
+    height: 60%;
+}
+.p_pics_img{
+    flex:4;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+}
+.p_pics_img img{
+    width: 90px;
+    height: 90px;
+    border-radius: 100px;
+    border: 3px solid rgb(44, 44, 44);
+    box-shadow: 1.5px 1.5px 3px rgba(0, 0, 0, 0.5); 
+
+}
+.p_pics_data{
+    flex:6;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    padding: 23px 0px;
+}
+.p_pics_data p{
+    font-size: 20px;
+    color: white;
+    background-color: black;
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+}
+#name{
+    height: 30px;
+    width: 180px;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding-left: 5px;
+    font-size: 26px;
+    letter-spacing: 0.8px; 
+    -webkit-text-stroke: 1.7px black;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.373);
+    user-select: none;
+}
+
+#chaya {
+    background-color: #252525;
+    height: 28px;
+    width: 140px;
+    letter-spacing: 1px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 25px;
+    padding-bottom: 2px;
+    background-image: linear-gradient(rgba(37, 37, 37, 0.6), rgba(37, 37, 37, 0.6)), 
+                      url('https://media.istockphoto.com/id/1411122313/vector/elegant-black-background-vector-illustration-with-vintage-distressed-grunge-texture-and-dark.jpg?s=612x612&w=0&k=20&c=tPe5ny-fKclwMceZi2tq3WIDUniLQ0MM20dVqwQ6Pq0=');
+    
+    color:#C6E800;
+}
+.rank{
+    transform: scaleX(-1);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0px 15px;
+}
+.rank img{
+    width: 70px;
+}
+.bio{
+    position: relative;
+    bottom: 12px;
+    border-radius: 0px 0px 10px 10px;
+    width: 100%;
+    height: 20%;
+    background-image: linear-gradient(rgba(37, 37, 37, 0.6), rgba(37, 37, 37, 0.6)), url('https://media.istockphoto.com/id/1411122313/vector/elegant-black-background-vector-illustration-with-vintage-distressed-grunge-texture-and-dark.jpg?s=612x612&w=0&k=20&c=tPe5ny-fKclwMceZi2tq3WIDUniLQ0MM20dVqwQ6Pq0=');
+}
+.bio_write{
+    margin-top: 12px;
+    display: flex;
+    padding: 10px 0px 0px 10px;
+    color: rgb(112, 112, 112);
+    user-select: none;
+}
+.bio input{
+    width: 100%;
+    margin-top: 12px;
+    display: flex;
+    padding: 10px 0px 0px 10px;
+    color:rgb(180, 180, 180);
+    user-select: none;
+    background-color: #00000000;
+    border: none;
+    outline: none;  
+}
+.bio input::placeholder, textarea::placeholder {
+    color: rgb(112, 112, 112);
+    font-style: italic;
+}
+
+.bio input:focus {
+    border-color: #f0f0f000; 
+}
+input:lang(th) {
+    font-family: "Mitr", cursive;
+    font-size: 13px;
+}
+.thread_that_user_post{
+    height: 40%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    bottom: 20px;
+    font-size: 15px;
+    user-select: none;
+}
+p:lang(th) {
+    font-family: "Mitr", cursive;
+    color: rgb(170, 170, 170);
+}

@@ -1,0 +1,36 @@
+@{
+    ViewData["Title"] = "Post Page";
+}
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/post.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+<body>
+
+<div class="post-section">
+    <form class="post-box">
+        <h1>Post Detail</h1>
+
+        <input class="post-input" type="text" placeholder="Title" name="title" value="">
+
+        <input class="post-input" type="text" placeholder="ImageUrl" name="ImageUrl" value="">
+
+        <input class="post-input" type="number" placeholder="Amount" name="amount" value="" min="2" max="10">
+
+       <input class="post-input" type="date" placeholder="Enddate" name="date" value="">
+
+
+        <textarea class="post-textarea" placeholder="Description" name="description"></textarea>
+        <textarea class="post-textarea" placeholder="Requirement" name="Requirement"></textarea>
+
+        <input class="post-btn" type="submit" name="submit" value="Post">
+        <a href="/" class="back-post">Back to posts</a>
+    </form>
+</div>
+
+</body>
+</html>

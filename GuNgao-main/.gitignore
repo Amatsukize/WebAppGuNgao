@@ -1,0 +1,39 @@
+# Visual Studio files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build and dependencies
+/bin/
+/obj/
+/packages/
+obj/
+# Sensitive configuration files
+/web.config
+/appsettings.json
+/appsettings.Development.json
+
+# Cache and logs
+/logs/
+*.log
+
+# IDE/Editor files
+.vs/
+.vscode/
+.idea/
+
+# Other unnecessary files
+*.swp
+*.swo
+*.tmp
+*.bak
+bin/Debug/net9.0/GuNgao.dll
+bin/Debug/net9.0/GuNgao.exe
+
+.fake
+obj/Debug/net9.0/apphost.exe
+bin/Debug/net9.0/GuNgao.pdb
+bin/Debug/net9.0/GuNgao.exe
+bin/Debug/net9.0/GuNgao.dll
+bin/Debug/net9.0/GuNgao.staticwebassets.endpoints.json

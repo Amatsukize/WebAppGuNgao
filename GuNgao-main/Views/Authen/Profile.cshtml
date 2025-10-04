@@ -1,0 +1,27 @@
+@{
+    ViewData["Title"] = "Profile Page";
+}
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/Profile.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+<body>
+    <section class="profile-section">
+        <div class="profile-box">
+            <h1>Profile</h1>
+
+            <form asp-action="UpdateUsername" method="post"  style="display:flex; justify-content:center; align-items: center; flex-direction: column; width: 100%;" >
+                <input class="profile-input" type="text" placeholder="Username" name="Username" required >
+                <input type="hidden" name="id" value="@ViewBag.User.Id" /> <!-- ส่ง ID ผู้ใช้อัพเดต -->
+                <input class="profile-btn" type="submit" value="Save Changes">
+            </form>
+
+        </div>
+    </section>
+</body>
+</html>

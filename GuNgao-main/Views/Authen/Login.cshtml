@@ -1,0 +1,52 @@
+@{
+    ViewData["Title"] = "Login Page";
+}
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/login.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+<body>
+
+<div class="login-section">
+    <div class="login-box">
+        <h1>Account Login</h1>
+
+        <form asp-action="Login" method="post" enctype="application/x-www-form-urlencoded" style="display:flex; justify-content:center; align-items: center; flex-direction: column; width: 100%;">
+            <input class="login-input" type="text" placeholder="Username/Email" name="email" required>
+
+            <div class="wrapper-eye">
+                <input class="login-input" type="password" placeholder="Password" name="password" required>
+                <span class="material-symbols-outlined" style="color: black; cursor: pointer;" 
+                      onclick="togglePassword(this)">visibility_off</span>
+            </div>
+
+            <div class="options">
+                <a href="/authen/Register">Register</a>
+                <a href="/authen/Forgotpassword">Forgot password?</a>
+            </div>
+
+            <input class="login-btn" type="submit" name="submit" value="Login">
+        </form>
+    </div>
+</div>
+
+</body>
+
+<script>
+    function togglePassword(icon) {
+        let input = icon.previousElementSibling; 
+        if (input.type === "password") {
+            input.type = "text";
+            icon.textContent = "visibility";
+        } else {
+            input.type = "password";
+            icon.textContent = "visibility_off"; 
+        }
+    }
+</script>
+
+</html>

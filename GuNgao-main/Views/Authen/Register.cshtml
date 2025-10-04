@@ -1,0 +1,78 @@
+@{
+    ViewData["Title"] = "Register Page";
+}
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/register.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+
+<body>
+    <section class="register-section">
+        <form asp-action="Register" method="post" autocomplete="off">
+            <div class="register-box">
+                <h1>Register</h1>
+                <input class="register-input" type="email" placeholder="Email" name="Email" required>
+                <div class="wrapper">
+                    <input class="register-input verification-input" type="text" placeholder="Verification Code" name="verification_code" required>
+                    <button type="button" class="verification-btn" onclick="sendOtp()">Send</button>
+                </div>
+                
+                <div class="wrapper-eye">
+                    <input class="register-input" type="password" placeholder="Enter password" name="Password" required>
+                    <span class="material-symbols-outlined" style="color: black; cursor: pointer;" onclick="togglePassword(this)">visibility_off</span>
+                </div>
+
+                <div class="wrapper-eye">
+                    <input class="register-input" type="password" placeholder="Enter password again" name="confirm_password" required>
+                    <span class="material-symbols-outlined" style="color: black; cursor: pointer;" onclick="togglePassword(this)">visibility_off</span>
+                </div>
+
+                <input class="register-btn" type="submit" value="Register">
+                <a href="/authen/Login" class="back-to-login">Back to Login</a>
+            </div>
+        </form>
+    </section>
+</body>
+
+<!-- JavaScript สำหรับสลับรหัสผ่าน -->
+<script>
+    function togglePassword(icon) {
+        let input = icon.previousElementSibling; // หา <input> ที่อยู่ก่อนหน้า <span>
+        if (input.type === "password") {
+            input.type = "text";
+            icon.textContent = "visibility"; // เปลี่ยนไอคอนเป็นตาเปิด
+        } else {
+            input.type = "password";
+            icon.textContent = "visibility_off"; // เปลี่ยนไอคอนเป็นตาปิด
+        }
+    }
+    function sendOtp() {
+        const emailInput = $('input[name="Email"]').val(); // ใช้ jQuery เพื่อเข้าถึงค่า input
+        console.log(emailInput);
+        
+        if (emailInput) {
+            $.ajax({
+                type: "POST",
+                url: '@Url.Action("SendOtp", "Authen")',
+                contentType: "application/json; charset=utf-8",
+                data: JSON.stringify({ email: emailInput }), // ส่งข้อมูลผ่าน body ในรูปแบบ JSON
+                dataType: "json",
+                success: function(data) {
+                    alert(data.message); 
+                },
+                error: function(xhr, status, error) {
+                    console.error('Error:', error);
+                }
+            });
+        } else {
+            alert("Please enter your email address.");
+        }
+    }
+</script>
+
+</html>

@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    background-color: rgba(0, 0, 0, 0.5); 
+    background-image: url(https://fastcdn.hoyoverse.com/content-v2/nap/114225/d9664f1281ca4dc8d057cbafb4df7ca9_754884677841569119.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center 60px;
+}
+body::after {
+    content: '';
+    position: fixed; /* เปลี่ยนเป็น fixed เพื่อให้มันไม่เลื่อนไปกับเนื้อหา */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh; /* ใช้ 100vh เพื่อให้เต็มหน้าจอ */
+    background-color: rgba(0, 0, 0, 0.5); /* สีดำทึบที่มีความโปร่งใส */
+    z-index: -1; /* ให้สีทึบอยู่เบื้องหลัง */
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Monomaniac One", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.nav_bar{
+    background-color: black;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: fixed;
+    z-index: 3;
+    
+}
+.nav_bar .nav_box{
+    height: 80%;
+    display: flex;
+    align-items: center;
+}
+.nav_bar .nav_box div{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.button{
+    background-color: rgba(255, 255, 255, 0);
+    width: 90px;
+    height: 35px;
+    border: none;   
+    margin: 0 10px 0 10px;
+    transition:all 0.5s;
+    border-radius: 10px;
+}
+.More{
+    background-color: rgba(255, 255, 255, 0);
+    width: 90px;
+    height: 35px;
+    border: none;   
+    margin: 0 7px 0 7px;
+}
+.More a{
+   text-decoration: none;
+   color: gray;
+}
+.button:hover{
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90px;
+    height: 35px;
+    border-radius: 20px;
+}
+.button a{
+    text-decoration: none;
+    color: gray;
+}
+.button a:hover{
+    text-decoration: none;
+    color: black;
+}
+.create_thread_btn{
+    background-color: #C6E800;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 110px;
+    height: 35px;
+    border-radius: 20px;
+}
+.create_thread_btn a{
+    text-decoration: none;
+    color: black;
+}

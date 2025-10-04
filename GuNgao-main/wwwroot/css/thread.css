@@ -1,0 +1,328 @@
+@import url('https://fonts.googleapis.com/css2?family=Mitr:wght@200;300;400;500;600;700&display=swap');
+.player-request-join-section{
+    width: 900px;
+    height: 600px;
+    border-radius: 5px;
+    background-color:#000000b2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 5px;
+    user-select: none;
+}
+.comment_section{
+    width: 400px;
+    height: 600px;
+    border-radius: 5px;
+    background-color:#000000b2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 5px;
+}
+.comment{
+    width: 400px;
+    height: 640px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-y: scroll;
+}
+.comment::-webkit-scrollbar {
+    width: 10px; /* ขนาดของ scrollbar */
+  }
+  
+  .comment::-webkit-scrollbar-thumb {
+    background-color: rgba(113, 113, 113, 0.552); 
+    border-radius: 10px;
+  }
+  
+  .comment::-webkit-scrollbar-track {
+    background-color: #8686865f;
+    border-radius: 10px;
+  }
+.player_thread{
+    padding-top: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 100px;
+}
+.box_comment{
+    width: 100%;
+    display: flex;
+    margin-top: 10px;
+}
+.user_img{
+    flex:2; 
+    display: flex;
+    justify-content: center;
+}
+.user_img img{
+    width: 40px;
+    height: 40px;
+    border-radius: 40px;
+}
+.comment_details{
+    flex:8;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+hr{
+    width: 100%;
+    border: 0;
+    border-top: 2px solid rgba(173, 173, 173, 0.552); 
+    position: sticky;
+    top: 44px;
+}
+
+.comment_header{
+    color:rgb(173, 173, 173);
+    font-size: 13px;
+    margin: 12px 0px 12px 12px;
+    align-self: start;
+    position: sticky;
+    top: 12px;
+}
+.username{
+    color:rgb(255, 255, 255);
+    font-size: 15px;
+    align-self: start;
+}
+.title{
+    color:rgb(173, 173, 173);
+    font-size: 11px;
+    align-self: start;
+    margin: 1px 0 1px 0;
+    display: flex;
+    align-items: center;
+}
+.user_comment{
+    color:rgb(255, 255, 255);
+    font-size: 12px;
+    align-self: start;
+}
+#date{
+    color:rgb(173, 173, 173);
+    margin-top: 7px;
+    font-size: 10px;
+    width: 230px;
+}
+.text_user_comment{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 10px;
+}
+.text_user_input{
+    background-color: rgba(128, 128, 128, 0);
+    width: 100%;
+    border: gray 1px solid;
+    border-radius: 5px;
+    height: 50px;
+    color: white;
+}
+.text_user_submit{
+    width: 0px;
+}
+input[type="text"] {
+    text-align: left; 
+    padding-top: 0px; 
+    padding-left: 5px;
+    box-sizing: border-box; 
+    vertical-align: top;
+}
+.text_user_input:focus {
+    border-color:#c5e800a3;
+    outline: none;
+}
+.text_user_submit{
+    width: 70px;
+    height: 50px;
+    background-color: #c5e800;
+    border-radius: 10px;
+    margin: 0 0 0 5px;
+}
+.material-symbols-outlined {
+  font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 5;
+}
+
+.material-symbols-outlined.active {
+  font-variation-settings:
+    'FILL' 1, 
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24;
+}
+#thumbup{
+    font-size: 17px;
+    align-self: flex-end;
+    justify-self: flex-end;
+    margin: 2px;
+    user-select: none;
+}
+#thumbdown:hover{
+   color: #ffffff3d;
+}
+#thumbup:hover{
+   color: #ffffff3d;
+}
+#thumbdown{
+    font-size: 17px;
+    align-self: flex-end;
+    justify-self: flex-end;
+    margin: 2px;
+    user-select: none;
+}
+.amount{
+    font-size: 12px;
+    justify-self: flex-end;
+    align-self: flex-end;
+    margin: 2px;
+    user-select: none;
+}
+.amount_player{
+    display: flex;
+    align-self: self-start;
+    color: rgb(173, 173, 173);
+    font-size: 31px;
+    margin:10px 0px 0px 20px
+}
+.player_contain{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0px 50px 0px 70px;
+}
+.player_contain::after {
+    content: "";
+    bottom: 0;
+    width: 100%; 
+    border-bottom: 2px solid  rgba(173, 173, 173, 0.552);
+}
+.parallelogram {
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    margin: 20px;
+    width: 7rem;
+    height: 8rem;
+    background-color: rgb(203, 203, 203);
+    transform: skew(10deg); /* เอียงกล่องสี่เหลี่ยม */
+    border-radius: 10px;
+    position: relative; /* ให้แน่ใจว่าภาพอยู่ในตำแหน่งที่ถูกต้อง */
+    overflow: hidden; /* ซ่อนส่วนที่เกินออกจากกรอบ */
+    border: 2px solid rgba(128, 128, 128, 0);
+    transition: all 200ms;
+}
+.parallelogram:hover{
+    border: 2px solid #c5e800;
+    width: 7.5rem;
+    height: 8.5rem;
+}
+.parallelogram img {
+    width: 120%;
+    height: 120%;
+    object-fit: cover;
+    position: absolute; 
+    top: 0;
+    left:-12px;
+    transform: skew(-10deg);
+}
+#add{
+    font-size: 40px;
+    color:  #989898;
+    transform: skew(-10deg);
+}
+.player_name{
+    width: 105%;
+    position: relative;
+    color: white;
+    background-color:#000000d4;
+    padding: 1px;
+    text-align: center;
+    top: 52px;
+}
+.player_profile{
+    width: 100%;
+    height: 100%;
+    position: absolute; 
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+.request_contain{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    overflow-y:scroll;
+    padding-top: 10px;
+}
+.req_from_player{
+    width: 70%;
+    background-color: rgb(227, 227, 227);
+    margin: 6px;
+    height: 40px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    
+}
+.request_contain::-webkit-scrollbar {
+    width: 8px; 
+}
+  
+.request_contain::-webkit-scrollbar-thumb {
+    background-color: rgba(113, 113, 113, 0.552); 
+    border-radius: 10px;
+}
+  
+.request_contain::-webkit-scrollbar-track {
+    background-color: #8686865f;
+    border-radius: 10px;
+}
+.p_to_join{
+    flex:7;
+    padding: 15px
+}
+.acp_rej{
+    flex:3;
+    display: flex;
+    justify-content: space-around;
+}
+.acp_rej a{
+    text-decoration: none;
+}
+.acp_btn{
+    color:#00cc00;
+}
+.rej_btn{
+    color:#ff0000;
+}
+.acp{
+    color:#00cc00;
+}
+.rej{
+    color:#ff0000;
+}
+.no_comment{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.no_comment p{
+   font-size: 13px;
+}
+p:lang(th) {
+    font-family: "Mitr", cursive;
+    color: rgb(170, 170, 170);
+}

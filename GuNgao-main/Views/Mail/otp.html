@@ -1,0 +1,148 @@
+<html lang="en">
+
+<style>
+        .otp-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 100vh;
+    height: 100vh;
+}
+
+.form-card {
+    background-color: black;
+    padding: 40px;
+    border-radius: 24px;
+    width: 460px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 4px 24px -8px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.message {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.greeting {
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+.description {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 16px;
+}
+
+.warning {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.warning span {
+    color: rgba(255, 255, 255, 0.95);
+    font-weight: 600;
+}
+
+.otp-container {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin-bottom: 32px;
+}
+
+.otp-number {
+    width: 40px;
+    height: 48px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #c2f732;
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+}
+
+
+.help-text {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.help-text a {
+    color: #c2f732;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+
+.help-text a:hover {
+    opacity: 0.8;
+}
+
+
+
+    </style>
+
+
+
+<body>
+
+    <div class="otp-section">
+
+
+        <div class="form-card">
+            <h1>Your OTP</h1>
+
+            <div class="message">
+                <p class="greeting">Hey Tomy,</p>
+                <p class="description">
+                    Thank you for choosing Archisketch Company. Use the following
+                    OTP to complete the procedure to change your email address.
+                </p>
+                <p class="warning">
+                    OTP is valid for <span>5 minutes</span>. Do not share this code with others,
+                    including Archisketch employees.
+                </p>
+            </div>
+
+            <div class="otp-container">
+                <p class="otp-number"><strong>{otp}</strong></p>
+                <p class="otp-number"><strong>{otp}</strong></p>
+                <p class="otp-number"><strong>{otp}</strong></p>
+                <p class="otp-number"><strong>{otp}</strong></p>
+                <p class="otp-number"><strong>{otp}</strong></p>
+                <p class="otp-number"><strong>{otp}</strong></p>
+            </div>
+
+
+            <div class="help-text">
+                Need help? Ask at <a href="mailto:archisketch@gmail.com">archisketch@gmail.com</a> or visit our
+                <a href="#">Help Center</a>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
